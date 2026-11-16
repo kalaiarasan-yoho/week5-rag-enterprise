@@ -1,0 +1,15 @@
+{"question":"How many days of annual leave do employees receive?","ground_truth":"Employees receive 20 days of annual leave.","expected_source":"employee_policy.pdf","answerable":true,"role":"employee"}
+{"question":"Who must approve leave requests?","ground_truth":"Leave requests must be approved by the manager.","expected_source":"employee_policy.pdf","answerable":true,"role":"employee"}
+{"question":"What documents are required for sick leave?","ground_truth":"Sick leave requires supporting documents.","expected_source":"employee_policy.pdf","answerable":true,"role":"employee"}
+{"question":"What is the HR policy code?","ground_truth":"The HR policy code is HR-204.","expected_source":"employee_policy.pdf","answerable":true,"role":"employee"}
+{"question":"What should employees do when a workplace accident occurs?","ground_truth":"Employees must report workplace accidents to HR immediately.","expected_source":"scanned_safety_policy.pdf","answerable":true,"role":"employee"}
+{"question":"What are the company's working hours?","ground_truth":"Working hours are 9 AM to 6 PM.","expected_source":"employee_handbook.docx","answerable":true,"role":"employee"}
+{"question":"What attendance rules must employees follow?","ground_truth":"Employees must follow company attendance rules.","expected_source":"employee_handbook.docx","answerable":true,"role":"employee"}
+{"question":"Who should employees contact for policy questions?","ground_truth":"Employees should contact HR for employee policy questions.","expected_source":"employee_handbook.docx","answerable":true,"role":"employee"}
+{"question":"What is Ravi's leave balance?","ground_truth":"Ravi has a leave balance of 12.","expected_source":"employee_data.xlsx","answerable":true,"role":"hr"}
+{"question":"What is Priya's leave balance?","ground_truth":"Priya has a leave balance of 15.","expected_source":"employee_data.xlsx","answerable":true,"role":"hr"}
+{"question":"How many employees are in the HR department?","ground_truth":"The HR department has 10 employees.","expected_source":"employee_data.xlsx","answerable":true,"role":"hr"}
+{"question":"How many employees are in the IT department?","ground_truth":"The IT department has 25 employees.","expected_source":"employee_data.xlsx","answerable":true,"role":"hr"}
+{"question":"How many days of maternity leave does the company provide?","ground_truth":"I don't know. The available documents do not specify maternity leave duration.","expected_source":"","answerable":false,"role":"employee"}
+{"question":"What is the deadline for submitting travel reimbursement claims?","ground_truth":"I don't know. The available documents do not specify a travel reimbursement deadline.","expected_source":"","answerable":false,"role":"employee"}
+{"question":"Does the company have a work-from-home policy?","ground_truth":"I don't know. The available documents do not specify a work-from-home policy.","expected_source":"","answerable":false,"role":"employee"}

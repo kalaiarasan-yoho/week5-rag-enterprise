@@ -1,0 +1,390 @@
+[
+    {
+        "question": "How many days of annual leave do employees receive?",
+        "answer": "Employees receive 20 days of annual leave.",
+        "expected_answer": "Employees receive 20 days of annual leave.",
+        "expected_source": "employee_policy.pdf",
+        "sources": [
+            {
+                "source": "employee_policy.pdf",
+                "page": "1"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 1"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 4"
+            }
+        ],
+        "answerable": true,
+        "role": "employee",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.9999999999999996,
+            "context_precision": 0.9999999999,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "Who must approve leave requests?",
+        "answer": "Leave requests must be approved by the manager.",
+        "expected_answer": "Leave requests must be approved by the manager.",
+        "expected_source": "employee_policy.pdf",
+        "sources": [
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 4"
+            },
+            {
+                "source": "employee_policy.pdf",
+                "page": "1"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 2"
+            }
+        ],
+        "answerable": true,
+        "role": "employee",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.862799840671861,
+            "context_precision": 0.49999999995,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "What documents are required for sick leave?",
+        "answer": "Sick leave requires supporting documents.",
+        "expected_answer": "Sick leave requires supporting documents.",
+        "expected_source": "employee_policy.pdf",
+        "sources": [
+            {
+                "source": "employee_policy.pdf",
+                "page": "1"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 1"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 4"
+            }
+        ],
+        "answerable": true,
+        "role": "employee",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 1.0000000000000002,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "What is the HR policy code?",
+        "answer": "HR-204",
+        "expected_answer": "The HR policy code is HR-204.",
+        "expected_source": "employee_policy.pdf",
+        "sources": [
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 4"
+            },
+            {
+                "source": "employee_policy.pdf",
+                "page": "1"
+            },
+            {
+                "source": "scanned_safety_policy.pdf",
+                "page": "1"
+            }
+        ],
+        "answerable": true,
+        "role": "employee",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.6654094181156125,
+            "context_precision": 0.49999999995,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "What should employees do when a workplace accident occurs?",
+        "answer": "Report workplace accidents to HR immediately.",
+        "expected_answer": "Employees must report workplace accidents to HR immediately.",
+        "expected_source": "scanned_safety_policy.pdf",
+        "sources": [
+            {
+                "source": "scanned_safety_policy.pdf",
+                "page": "1"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 2"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 1"
+            }
+        ],
+        "answerable": true,
+        "role": "employee",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.8681794512638376,
+            "context_precision": 0.8333333332916666,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "What are the company's working hours?",
+        "answer": "Working hours are 9 AM to 6 PM.",
+        "expected_answer": "Working hours are 9 AM to 6 PM.",
+        "expected_source": "employee_handbook.docx",
+        "sources": [
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 3"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 1"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 4"
+            }
+        ],
+        "answerable": true,
+        "role": "employee",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.9033299791548123,
+            "context_precision": 0.9999999999,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "What attendance rules must employees follow?",
+        "answer": "I don't know.",
+        "expected_answer": "Employees must follow company attendance rules.",
+        "expected_source": "employee_handbook.docx",
+        "sources": [
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 2"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 1"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 4"
+            }
+        ],
+        "answerable": true,
+        "role": "employee",
+        "scores": {
+            "faithfulness": 0.0,
+            "answer_relevancy": 0.0,
+            "context_precision": 0.0,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "Who should employees contact for policy questions?",
+        "answer": "HR",
+        "expected_answer": "Employees should contact HR for employee policy questions.",
+        "expected_source": "employee_handbook.docx",
+        "sources": [
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 4"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 2"
+            },
+            {
+                "source": "employee_policy.pdf",
+                "page": "1"
+            }
+        ],
+        "answerable": true,
+        "role": "employee",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.0,
+            "context_precision": 0.9999999999,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "What is Ravi's leave balance?",
+        "answer": "12",
+        "expected_answer": "Ravi has a leave balance of 12.",
+        "expected_source": "employee_data.xlsx",
+        "sources": [
+            {
+                "source": "employee_data.xlsx",
+                "page": "Leave"
+            }
+        ],
+        "answerable": true,
+        "role": "hr",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.46034655497166277,
+            "context_precision": 0.9999999999,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "What is Priya's leave balance?",
+        "answer": "15",
+        "expected_answer": "Priya has a leave balance of 15.",
+        "expected_source": "employee_data.xlsx",
+        "sources": [
+            {
+                "source": "employee_data.xlsx",
+                "page": "Leave"
+            }
+        ],
+        "answerable": true,
+        "role": "hr",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.40408977836898735,
+            "context_precision": 0.9999999999,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "How many employees are in the HR department?",
+        "answer": "10",
+        "expected_answer": "The HR department has 10 employees.",
+        "expected_source": "employee_data.xlsx",
+        "sources": [
+            {
+                "source": "employee_data.xlsx",
+                "page": "Departments"
+            }
+        ],
+        "answerable": true,
+        "role": "hr",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.35005385423983054,
+            "context_precision": 0.9999999999,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "How many employees are in the IT department?",
+        "answer": "25",
+        "expected_answer": "The IT department has 25 employees.",
+        "expected_source": "employee_data.xlsx",
+        "sources": [
+            {
+                "source": "employee_data.xlsx",
+                "page": "Departments"
+            }
+        ],
+        "answerable": true,
+        "role": "hr",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.3758756247615311,
+            "context_precision": 0.9999999999,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "How many days of maternity leave does the company provide?",
+        "answer": "I don't know.",
+        "expected_answer": "I don't know. The available documents do not specify maternity leave duration.",
+        "expected_source": "",
+        "sources": [
+            {
+                "source": "employee_policy.pdf",
+                "page": "1"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 3"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 4"
+            }
+        ],
+        "answerable": false,
+        "role": "employee",
+        "scores": {
+            "faithfulness": 0.0,
+            "answer_relevancy": 0.0,
+            "context_precision": 0.0,
+            "context_recall": 0.0
+        }
+    },
+    {
+        "question": "What is the deadline for submitting travel reimbursement claims?",
+        "answer": "I don't know.",
+        "expected_answer": "I don't know. The available documents do not specify a travel reimbursement deadline.",
+        "expected_source": "",
+        "sources": [
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 4"
+            },
+            {
+                "source": "employee_policy.pdf",
+                "page": "1"
+            },
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 3"
+            }
+        ],
+        "answerable": false,
+        "role": "employee",
+        "scores": {
+            "faithfulness": 0.0,
+            "answer_relevancy": 0.0,
+            "context_precision": 0.0,
+            "context_recall": 0.0
+        }
+    },
+    {
+        "question": "Does the company have a work-from-home policy?",
+        "answer": "I don't know.",
+        "expected_answer": "I don't know. The available documents do not specify a work-from-home policy.",
+        "expected_source": "",
+        "sources": [
+            {
+                "source": "employee_handbook.docx",
+                "page": "Paragraph 4"
+            },
+            {
+                "source": "employee_policy.pdf",
+                "page": "1"
+            },
+            {
+                "source": "scanned_safety_policy.pdf",
+                "page": "1"
+            }
+        ],
+        "answerable": false,
+        "role": "employee",
+        "scores": {
+            "faithfulness": 0.0,
+            "answer_relevancy": 0.0,
+            "context_precision": 0.0,
+            "context_recall": 0.0
+        }
+    }
+]
